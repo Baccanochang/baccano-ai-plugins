@@ -1,0 +1,11 @@
+{
+  "name": "baccano-complex-dev",
+  "version": "2.2.0",
+  "description": "复杂需求开发工作流 - 多角色协作的敏捷开发流程，测试左移、即时审核、可选单元测试生成、流程反思",
+  "author": {
+    "name": "baccano AI Team"
+  },
+  "keywords": ["workflow", "development", "complex", "需求开发", "多角色协作", "敏捷", "单元测试"],
+  "commands": ["./commands/baccano-complex-dev.md"],
+  "skills": []
+}
